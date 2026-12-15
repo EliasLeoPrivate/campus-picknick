@@ -8,5 +8,7 @@
  - Wodka
 ## Programm 
  - Ankommen und Decken ausbreite
+ - Essen gehen im Restaurant
+ - Duschen
 # Mitbringen
  - Picknickdecke
