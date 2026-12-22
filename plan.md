@@ -12,3 +12,5 @@
  - Duschen
 # Mitbringen
  - Picknickdecke
+ - Geld
+ - Shampoo
